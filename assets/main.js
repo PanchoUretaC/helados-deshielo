@@ -1,6 +1,6 @@
 // Clave pública de https://web3forms.com. Identifica a qué correo llegan los
 // mensajes sin mostrarlo en la página. No es secreta: puede estar en el repo.
-const ACCESS_KEY = "";
+const ACCESS_KEY = "003e7f88-71ff-48e4-b6d8-34fef710e1eb";
 
 const formulario = document.getElementById("formulario");
 const mensaje = document.getElementById("mensaje");

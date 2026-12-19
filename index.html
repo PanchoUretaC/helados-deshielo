@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deshielo | Helados de paleta</title>
+  <meta name="description" content="Paletas heladas con sabores chilenos: lúcuma, maqui, chirimoya, frambuesa y más. Escríbenos para pedidos, eventos y tiendas.">
+  <meta name="theme-color" content="#f7a928">
+  <meta property="og:title" content="Deshielo | Helados de paleta">
+  <meta property="og:description" content="Paletas heladas con sabores chilenos para pedidos, eventos y tiendas.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='14' y='20' width='4' height='11' rx='2' fill='%23b9682e'/%3E%3Cpath d='M7 10a9 9 0 0 1 18 0v14H7z' fill='%23e23d64'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body class="bg-hielo font-sans text-tinta antialiased">
+
+  <svg class="hidden" aria-hidden="true">
+    <symbol id="paleta" viewBox="0 0 120 260">
+      <rect x="50" y="170" width="20" height="84" rx="10" fill="#e6bd84"/>
+      <path class="paleta" d="M10 60a50 50 0 0 1 100 0v126a11 11 0 0 1-22 0v-4a9 9 0 0 0-18 0v22a11 11 0 0 1-22 0v-20a8 8 0 0 0-16 0v2a11 11 0 0 1-22 0z"/>
+      <path style="fill:var(--d)" d="M10 60a50 50 0 0 1 100 0v44c-17 14-33-8-50 4s-33 10-50-2z"/>
+      <rect x="36" y="42" width="10" height="112" rx="5" fill="#fff" opacity=".28"/>
+      <rect x="74" y="42" width="10" height="112" rx="5" fill="#2b1036" opacity=".1"/>
+    </symbol>
+  </svg>
+
+  <a href="#contenido" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2">Saltar al contenido</a>
+
+  <header class="sticky top-0 z-40 bg-lucuma">
+    <div class="mx-auto flex max-w-6xl items-center justify-between gap-6 px-5 py-4 sm:px-8">
+      <a href="#contenido" class="font-display text-2xl">Deshielo</a>
+      <nav aria-label="Principal" class="flex items-center gap-8 font-medium">
+        <a href="#sabores" class="hidden underline-offset-4 hover:underline sm:inline">Sabores</a>
+        <a href="#pedidos" class="hidden underline-offset-4 hover:underline sm:inline">Pedidos</a>
+        <a href="#contacto" class="rounded-full bg-tinta px-5 py-2.5 text-white transition-colors hover:bg-maqui">Escríbenos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="overflow-hidden bg-lucuma">
+      <div class="mx-auto grid max-w-6xl items-end gap-10 px-5 pt-12 sm:px-8 lg:grid-cols-[1.15fr_1fr] lg:pt-16">
+        <div class="pb-4 lg:pb-28">
+          <h1 class="font-display text-[clamp(3rem,8vw,5.75rem)] leading-[0.98] text-balance">Cómetelo antes de que se derrita.</h1>
+          <p class="mt-6 max-w-md text-lg leading-relaxed sm:text-xl">Paletas heladas con sabores de acá: lúcuma, maqui, chirimoya y otros que ya conoces de la casa de tu abuela.</p>
+          <div class="mt-8 flex flex-wrap items-center gap-x-7 gap-y-4">
+            <a href="#contacto" class="rounded-full bg-tinta px-7 py-4 font-bold text-white transition-colors hover:bg-maqui">Hacer un pedido</a>
+            <a href="#sabores" class="font-bold underline decoration-2 underline-offset-4 hover:decoration-4">Ver los sabores</a>
+          </div>
+        </div>
+        <div class="flex items-start justify-center gap-3 sm:gap-6" aria-hidden="true">
+          <svg viewBox="0 0 120 260" class="mt-20 w-[28%] max-w-40" style="--p:#e4efd0;--d:#4a1d5e"><use href="#paleta"/></svg>
+          <svg viewBox="0 0 120 260" class="w-[36%] max-w-52" style="--p:#e23d64;--d:#fff4ea"><use href="#paleta"/></svg>
+          <svg viewBox="0 0 120 260" class="mt-28 w-[28%] max-w-40" style="--p:#9fdcc4;--d:#5a2b17"><use href="#paleta"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="sabores" class="mx-auto max-w-6xl px-5 py-20 sm:px-8 lg:py-28">
+      <h2 class="font-display text-4xl sm:text-5xl">Seis sabores</h2>
+      <p class="mt-4 max-w-xl text-lg leading-relaxed">Tres de fruta y tres cremosos. Elige uno y te lo dejamos anotado en el formulario.</p>
+
+      <ul class="mt-12 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3">
+        <li class="flex flex-col rounded-3xl bg-lucuma p-5 sm:p-7">
+          <svg viewBox="0 0 120 260" class="mx-auto h-44 sm:h-56" style="--p:#fff0cf;--d:#b9682e" aria-hidden="true"><use href="#paleta"/></svg>
+          <h3 class="mt-6 font-display text-2xl sm:text-3xl">Lúcuma</h3>
+          <p class="mt-2 leading-snug">Cremosa, con baño de manjar.</p>
+          <a href="#contacto" data-sabor="Lúcuma" class="mt-auto pt-5 font-bold underline underline-offset-4 hover:decoration-2">Pedir lúcuma</a>
+        </li>
+        <li class="flex flex-col rounded-3xl bg-maqui p-5 text-white sm:p-7">
+          <svg viewBox="0 0 120 260" class="mx-auto h-44 sm:h-56" style="--p:#a35fc4;--d:#e9d4f3" aria-hidden="true"><use href="#paleta"/></svg>
+          <h3 class="mt-6 font-display text-2xl sm:text-3xl">Maqui</h3>
+          <p class="mt-2 leading-snug">De fruta, intensa. Tiñe la lengua.</p>
+          <a href="#contacto" data-sabor="Maqui" class="mt-auto pt-5 font-bold underline underline-offset-4 hover:decoration-2">Pedir maqui</a>
+        </li>
+        <li class="flex flex-col rounded-3xl bg-chirimoya p-5 sm:p-7">
+          <svg viewBox="0 0 120 260" class="mx-auto h-44 sm:h-56" style="--p:#ffffff;--d:#f7a928" aria-hidden="true"><use href="#paleta"/></svg>
+          <h3 class="mt-6 font-display text-2xl sm:text-3xl">Chirimoya alegre</h3>
+          <p class="mt-2 leading-snug">De fruta, con jugo de naranja.</p>
+          <a href="#contacto" data-sabor="Chirimoya alegre" class="mt-auto pt-5 font-bold underline underline-offset-4 hover:decoration-2">Pedir chirimoya</a>
+        </li>
+        <li class="flex flex-col rounded-3xl bg-[#ffc9d4] p-5 sm:p-7">
+          <svg viewBox="0 0 120 260" class="mx-auto h-44 sm:h-56" style="--p:#e23d64;--d:#b3224a" aria-hidden="true"><use href="#paleta"/></svg>
+          <h3 class="mt-6 font-display text-2xl sm:text-3xl">Frambuesa</h3>
+          <p class="mt-2 leading-snug">De fruta, ácida y con pepitas.</p>
+          <a href="#contacto" data-sabor="Frambuesa" class="mt-auto pt-5 font-bold underline underline-offset-4 hover:decoration-2">Pedir frambuesa</a>
+        </li>
+        <li class="flex flex-col rounded-3xl bg-menta p-5 sm:p-7">
+          <svg viewBox="0 0 120 260" class="mx-auto h-44 sm:h-56" style="--p:#e3f8ef;--d:#5a2b17" aria-hidden="true"><use href="#paleta"/></svg>
+          <h3 class="mt-6 font-display text-2xl sm:text-3xl">Menta chocolate</h3>
+          <p class="mt-2 leading-snug">Cremosa, con baño crujiente.</p>
+          <a href="#contacto" data-sabor="Menta chocolate" class="mt-auto pt-5 font-bold underline underline-offset-4 hover:decoration-2">Pedir menta</a>
+        </li>
+        <li class="flex flex-col rounded-3xl bg-[#5a2b17] p-5 text-white sm:p-7">
+          <svg viewBox="0 0 120 260" class="mx-auto h-44 sm:h-56" style="--p:#d98a4b;--d:#fff0dc" aria-hidden="true"><use href="#paleta"/></svg>
+          <h3 class="mt-6 font-display text-2xl sm:text-3xl">Manjar nuez</h3>
+          <p class="mt-2 leading-snug">Cremosa, con nuez picada.</p>
+          <a href="#contacto" data-sabor="Manjar nuez" class="mt-auto pt-5 font-bold underline underline-offset-4 hover:decoration-2">Pedir manjar nuez</a>
+        </li>
+      </ul>
+    </section>
+
+    <section id="pedidos" class="bg-white">
+      <div class="mx-auto grid max-w-6xl gap-10 px-5 py-20 sm:px-8 lg:grid-cols-[1fr_1.6fr] lg:gap-16 lg:py-28">
+        <h2 class="font-display text-4xl text-balance sm:text-5xl">Para la casa, la fiesta o tu local</h2>
+        <dl class="divide-y-2 divide-tinta/15">
+          <div class="pb-7">
+            <dt class="text-xl font-bold">Para la casa</dt>
+            <dd class="mt-2 max-w-prose text-lg leading-relaxed">Arma una caja con los sabores que quieras, mezclados o todos iguales.</dd>
+          </div>
+          <div class="py-7">
+            <dt class="text-xl font-bold">Cumpleaños y eventos</dt>
+            <dd class="mt-2 max-w-prose text-lg leading-relaxed">Cuéntanos la fecha y cuántas personas van. Te ayudamos a calcular la cantidad.</dd>
+          </div>
+          <div class="pt-7">
+            <dt class="text-xl font-bold">Cafeterías y tiendas</dt>
+            <dd class="mt-2 max-w-prose text-lg leading-relaxed">¿Quieres vender nuestras paletas? Escríbenos con el nombre y la comuna de tu local.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="contacto" class="bg-menta">
+      <div class="mx-auto grid max-w-6xl gap-10 px-5 py-20 sm:px-8 lg:grid-cols-[1fr_1.6fr] lg:gap-16 lg:py-28">
+        <div>
+          <h2 class="font-display text-4xl sm:text-5xl">Escríbenos</h2>
+          <p class="mt-4 max-w-sm text-lg leading-relaxed">Dinos qué necesitas y te respondemos al correo que nos dejes.</p>
+        </div>
+
+        <form id="formulario" action="https://api.web3forms.com/submit" method="POST" class="rounded-3xl bg-white p-6 sm:p-10">
+          <div class="grid gap-6 sm:grid-cols-2">
+            <div>
+              <label for="nombre" class="font-bold">Nombre</label>
+              <input id="nombre" name="name" type="text" autocomplete="name" required maxlength="100" class="campo">
+            </div>
+            <div>
+              <label for="correo" class="font-bold">Correo</label>
+              <input id="correo" name="email" type="email" autocomplete="email" required maxlength="200" class="campo">
+            </div>
+            <div class="sm:col-span-2">
+              <label for="motivo" class="font-bold">¿Para qué es?</label>
+              <select id="motivo" name="motivo" class="campo">
+                <option>Pedido para la casa</option>
+                <option>Cumpleaños o evento</option>
+                <option>Cafetería o tienda</option>
+                <option>Otra consulta</option>
+              </select>
+            </div>
+            <div class="sm:col-span-2">
+              <label for="mensaje" class="font-bold">Mensaje</label>
+              <textarea id="mensaje" name="message" rows="5" required maxlength="3000" class="campo"></textarea>
+            </div>
+          </div>
+          <!-- Trampa para bots: las personas no la ven -->
+          <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button type="submit" class="mt-7 w-full cursor-pointer rounded-full bg-tinta px-8 py-4 font-bold text-white transition-colors hover:bg-maqui disabled:cursor-wait disabled:opacity-60 sm:w-auto">Enviar mensaje</button>
+          <p id="estado" role="status" class="mt-5 font-medium empty:hidden"></p>
+          <noscript><p class="mt-5 font-medium">Activa JavaScript en tu navegador para enviar el formulario.</p></noscript>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-tinta text-white">
+    <div class="mx-auto flex max-w-6xl flex-wrap items-baseline justify-between gap-4 px-5 py-10 sm:px-8">
+      <p class="font-display text-2xl">Deshielo</p>
+      <p>Helados de paleta</p>
+    </div>
+  </footer>
+
+  <script src="assets/main.js" defer></script>
+</body>
+</html>

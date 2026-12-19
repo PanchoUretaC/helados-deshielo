@@ -1,0 +1,53 @@
+@import "tailwindcss" source(none);
+@source "../index.html";
+
+@theme {
+  --font-display: "Bagel Fat One", "Arial Rounded MT Bold", system-ui, sans-serif;
+  --font-sans: "Figtree", system-ui, sans-serif;
+
+  --color-tinta: #2b1036;
+  --color-maqui: #4a1d5e;
+  --color-lucuma: #f7a928;
+  --color-frambuesa: #e23d64;
+  --color-chirimoya: #e4efd0;
+  --color-menta: #9fdcc4;
+  --color-manjar: #b9682e;
+  --color-hielo: #f4f7fb;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-frambuesa);
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  .campo {
+    @apply mt-2 block w-full rounded-xl border-2 border-tinta/55 bg-white px-4 py-3 text-base text-tinta;
+  }
+
+  .campo:focus {
+    @apply border-maqui;
+  }
+
+  /* Colores de cada paleta: --p es la base y --d el baño superior */
+  .paleta {
+    fill: var(--p);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    transition: none !important;
+  }
+}
